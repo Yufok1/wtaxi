@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: Wtaxi
+## Notes: A departures board for Warlock summons. Reads the ads already in chat, so nobody else needs the addon.
+## Author: Toasteedo
+## Version: 0.8.0-beta
+## X-License: GPL-3.0-only
+## X-Category: Warlock
+## IconTexture: Interface\AddOns\Wtaxi\Icon
+## SavedVariables: WtaxiDB
+## OptionalDeps: Wuber, Wlift
+
+Places.lua
+Parse.lua
+Core.lua
+Board.lua
+Queue.lua
+Buyers.lua
+WuberLink.lua
+Flap.lua
+Show.lua
+UI.lua
